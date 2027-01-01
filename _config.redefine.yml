@@ -3,7 +3,7 @@
 
 info:
   title: 叶同学的博客
-  subtitle: 探索科技与艺术的边界
+  subtitle: 记录学习、安全研究与日常
   author: 叶同学
   url: https://atmg-1.github.io/atmg.github.io
 
@@ -55,7 +55,7 @@ global:
   open_graph:
     enable: true
     image: /images/redefine-og.webp
-    description: 分享编程技术、科幻美学与创新思维的个人博客
+    description: 叶同学的个人博客：记录计算机学习、AI 安全实践、项目经历与大学生活。
   google_analytics:
     enable: false
     id:
@@ -75,8 +75,9 @@ home_banner:
   title: 叶同学的博客
   subtitle:
     text:
-      - 探索科技与艺术的边界
-      - 代码 · 科幻 · 创造
+      - 计算机系大二在读
+      - 方向：渗透测试与 AI 安全
+      - 记录学习、项目与生活
     hitokoto:
       enable: false
       show_author: false
@@ -144,7 +145,7 @@ home:
     enable: true
     position: left
     first_item: info
-    announcement: 探索科技与艺术的边界
+    announcement: 叶同学，计算机系大二在读。关注渗透测试、漏洞挖掘与 AI Agent 自动化，正在补硬件方向的基础。这里记录学习笔记、阶段总结和日常。
     show_on_mobile: true
     links:
       Archives:
